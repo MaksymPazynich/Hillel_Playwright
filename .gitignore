@@ -1,0 +1,7 @@
+node_modules/
+.husky/
+test-results/
+playwright-report/
+blob-report/
+playwright/.local-browsers/
+.env
